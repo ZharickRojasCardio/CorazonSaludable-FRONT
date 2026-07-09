@@ -1,0 +1,207 @@
+{
+  "login": {
+    "title": "Dashboard Corazón Saludable",
+    "login": "Iniciar sesión",
+    "welcome": "Bienvenido",
+    "email": "Correo",
+    "password": "Contraseña",
+    "forgotPassword": "Olvidé mi contraseña"
+  },
+  "inputs": {
+    "imageInput": {
+      "action": "Subir foto",
+      "dragAndDrop": "o arrastrar y soltar",
+      "formats": "PNG, JPG, JPEG hasta 1MB"
+    }
+  },
+  "dashboard": {
+    "changePassword": {
+      "text": "Al momento de cambiar la contraseña, se cerrará la sesión y deberás iniciar sesión nuevamente.",
+      "title": "Cambio de contraseña"
+    },
+    "sideNav": {
+      "patients": "Estadísticas por paciente",
+      "statistics": "Estadísticas generales",
+      "usersAdmin": "Administración de usuarios",
+      "articlesAdmin": "Adminitración de artículos",
+      "configs": "Configuración del sistema",
+      "account": {
+        "logout": "Cerrar sesión",
+        "account": "Cuenta"
+      }
+    },
+    "patients": {
+      "noOptions": "No hay coincidencias con el número de documento ingresado",
+      "label": "Estadísticas por paciente",
+      "searchPatients": "Ingresa el número de documento del paciente para iniciar la búsqueda",
+      "patientInfo": {
+        "label": "Información del paciente",
+        "name": "Nombre",
+        "gender": "Género",
+        "age": "Edad",
+        "idNumber": "# de Identificación",
+        "cardiovascularRisk": "Riesgo cardiovascular"
+      },
+      "filters": {
+        "label": "Filtros",
+        "years": "Filtrar por años",
+        "months": "Filtrar por mes"
+      },
+      "data": {
+        "label": "Datos",
+        "cardiovascularRiskSeries": "Riesgo cardiovascular estimado (%)"
+      }
+    },
+    "statistics": {
+      "label": "Estadísticas generales",
+      "filters": {
+        "filters": "Filtros",
+        "genderFilter": "Filtrar por género",
+        "ageGroup": "Filtrar por grupo de edad",
+        "cardiovascularRisk": "Filtrar por riesgo cardiovascular",
+        "department": "Filtrar por departamento",
+        "city": "Filtrar por ciudad"
+      },
+      "data": {
+        "data": "Datos"
+      }
+    },
+    "admin": {
+      "label": "Administración de usuarios",
+      "doctors": {
+        "add": "Agregar doctor",
+        "edit": "Editar",
+        "table": {
+          "name": "Nombre",
+          "email": "Correo",
+          "specialty": "Especialidad",
+          "status": "Status"
+        },
+        "drawer": {
+          "successCreate": "Doctor creado exitosamente",
+          "successUpdate": "Doctor actualizado exitosamente",
+          "edit": "Editar Doctor",
+          "add": "Agregar doctor",
+          "name": "Nombre",
+          "email": "Correo",
+          "specialty": "Especialidad",
+          "button": {
+            "add": "Agregar",
+            "update": "Actualizar"
+          }
+        },
+        "specialty": "{specialty, select, Cardiology {Cardiología} Nutrition {Nutrición} Endocrinology {Endocrinología} Neumology {Neumología} other {Otra}}"
+      },
+      "admins": {
+        "add": "Agregar administrador",
+        "edit": "Editar",
+        "table": {
+          "name": "Nombre",
+          "email": "Correo",
+          "status": "Status"
+        },
+        "drawer": {
+          "successCreate": "Administrador creado exitosamente",
+          "successUpdate": "Administrador actualizado exitosamente",
+          "edit": "Editar Administrador",
+          "add": "Agregar administrador",
+          "name": "Nombre",
+          "email": "Correo",
+          "button": {
+            "add": "Agregar",
+            "update": "Actualizar"
+          }
+        }
+      }
+    },
+    "articles": {
+      "label": "Administración de artículos",
+      "themes": {
+        "add": "Agregar un tema",
+        "portrait": {
+          "label": "Portada"
+        },
+        "modal": {
+          "title": "Agregar nuevo tema",
+          "titleEdit": "Editar tema: ",
+          "theme": "Tema",
+          "description": "Descripción",
+          "actions": {
+            "add": "Agregar",
+            "cancel": "Cancelar",
+            "delete": "Eliminar",
+            "edit": "Editar",
+            "save": "Guardar"
+          }
+        },
+        "snackbar": {
+          "successDelete": "Tema eliminado con éxito",
+          "successUpdate": "Tema editado con éxito",
+          "successCreate": "Tema creado correctamente"
+        }
+      },
+      "documents": {
+        "add": "Agregar un artículo",
+        "draft": "Draft",
+        "actions": {
+          "add": "Agregar",
+          "cancel": "Cancelar",
+          "publish": "Publicar",
+          "edit": "Editar"
+        },
+        "detail": {
+          "name": "Nombre",
+          "description": "Descripción",
+          "content": "Contenido",
+          "authors": "Autores",
+          "references": "Referencias"
+        },
+        "snackbar": {
+          "successUpdate": "Artículo actualizado correctamente",
+          "successDelete": "Artículo eliminado correctamente",
+          "successCreate": "Artículo creado correctamente"
+        },
+        "modal": {
+          "title": "Agregar artículo nuevo",
+          "titleEdit": "Editar artículo: ",
+          "titleDelete": "¿Estás seguro de que deseas eliminar este artículo?",
+          "portrait": {
+            "label": "Portada",
+            "upload": "Subir foto",
+            "dragAndDrop": "o arrastrar y soltar",
+            "formats": "PNG, JPG, JPEG hasta 1MB"
+          },
+          "name": "Nombre",
+          "documentTitle": "Título",
+          "description": "Descripción",
+          "content": "Contenido",
+          "authors": "Autores",
+          "references": "Referencias",
+          "actions": {
+            "add": "Agregar",
+            "cancel": "Cancelar",
+            "publish": "Publicar",
+            "edit": "Editar",
+            "delete": "Eliminar",
+            "save": "Guardar"
+          }
+        }
+      }
+    },
+    "systemOptions": {
+      "name": "Nombre",
+      "value": "Valor",
+      "actions": "Acciones",
+      "edit": "Editar",
+      "modal": {
+        "editTitle": "Editar opción del sistema: ",
+        "value": "Valor",
+        "cancel": "Cancelar",
+        "save": "Guardar"
+      },
+      "alert": {
+        "success": "Opción del sistema editada con éxito"
+      }
+    }
+  }
+}

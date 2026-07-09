@@ -1,0 +1,3 @@
+@import "tailwindcss";
+:root { --font-poppins: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;}
+.font-poppins { font-family: var(--font-poppins);}
